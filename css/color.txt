@@ -1,6 +1,6 @@
 Main Color
-    Navy		#000080
-    White       #FFFFFF
+    Navy		    #000080
+    White           #FFFFFF
 
 
 Neon Palettes
