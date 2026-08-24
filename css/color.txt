@@ -4,14 +4,14 @@ Main Color
 
 
 Neon Palettes
-    Neon Green 	#33CCCC 
-    Neon Blue 	#33CCFF 
-    Neon Purple	#6699FF
-    Neon Yellow	#FFCC00 
-    Neon Orange	#FF6600 
-    Neon Red	#FF0066
-    Green       #66FF33
-    Background  #041F30
+    Neon Green 	    #33CCCC 
+    Neon Blue 	    #33CCFF 
+    Neon Purple	    #6699FF
+    Neon Yellow	    #FFCC00 
+    Neon Orange	    #FF6600 
+    Neon Red	    #FF0066
+    Green           #66FF33
+    Background      #041F30
 
 
 Navy Palettes (Ocean Depths)
