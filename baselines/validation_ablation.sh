@@ -38,7 +38,7 @@ CUDA_DEVICE='cuda:2'
 
 for scenario in $class_sn_value
 do
-    python validation_YOLO.py \
+    python validation.py \
         -d $DATA_PATH   -n $DATA_NAME   -y "${VERSION_NAME}_SCENARIO_${scenario}"   \
         -p $MODEL_PATH  -m "ABLATION/yolov12x_TSBOW"                                \
         -c $CUDA_DEVICE -i $IMAGE_SIZE  -b $BATCH_SIZE_YOLO12x                      \
@@ -52,7 +52,7 @@ CUDA_DEVICE='cuda:1'
 
 for weather in $class_w_value
 do
-    python validation_YOLO.py \
+    python validation.py \
         -d $DATA_PATH   -n $DATA_NAME   -y "${VERSION_NAME}_WEATHER_${weather}"     \
         -p $MODEL_PATH  -m "ABLATION/yolov12x_TSBOW"                                \
         -c $CUDA_DEVICE -i $IMAGE_SIZE  -b $BATCH_SIZE_YOLO12x                      \
@@ -66,7 +66,7 @@ CUDA_DEVICE='cuda:2'
 
 for scale in $class_s_value
 do
-    python validation_YOLO.py \
+    python validation.py \
         -d $DATA_PATH   -n $DATA_NAME   -y "${VERSION_NAME}_SCALE_${scale}"         \
         -p $MODEL_PATH  -m "ABLATION/yolov12x_TSBOW"                                \
         -c $CUDA_DEVICE -i $IMAGE_SIZE  -b $BATCH_SIZE_YOLO12x                      \
@@ -80,7 +80,7 @@ CUDA_DEVICE='cuda:3'
 
 for roadtype in $class_r_value
 do
-    python validation_YOLO.py \
+    python validation.py \
         -d $DATA_PATH   -n $DATA_NAME   -y "${VERSION_NAME}_ROADTYPE_${roadtype}"   \
         -p $MODEL_PATH  -m "ABLATION/yolov12x_TSBOW"                                \
         -c $CUDA_DEVICE -i $IMAGE_SIZE  -b $BATCH_SIZE_YOLO12x                      \
@@ -94,7 +94,7 @@ CUDA_DEVICE='cuda:1'
 
 for traffic in $class_t_value
 do
-    python validation_YOLO.py \
+    python validation.py \
         -d $DATA_PATH   -n $DATA_NAME   -y "${VERSION_NAME}_TRAFFIC_${traffic}"     \
         -p $MODEL_PATH  -m "ABLATION/yolov12x_TSBOW"                                \
         -c $CUDA_DEVICE -i $IMAGE_SIZE  -b $BATCH_SIZE_YOLO12x                      \
