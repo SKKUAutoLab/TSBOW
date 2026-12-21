@@ -1,6 +1,9 @@
 # How to Run
 # bash validation_ablation.sh
 
+eval "$(conda shell.bash hook)"
+conda activate yolov12
+
 DATA_PATH='NGOCHDM/Dataset/'
 DATA_NAME='TSBOW'
 
