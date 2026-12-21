@@ -1,4 +1,5 @@
-# usage: bash filename.sh
+# How to Run
+# bash validation_ablation.sh
 
 DATA_PATH='NGOCHDM/Dataset/'
 DATA_NAME='TSBOW'
