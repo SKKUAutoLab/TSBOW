@@ -4,7 +4,6 @@
 eval "$(conda shell.bash hook)"
 
 conda create -n yolov12  python=3.11 -y
-
 conda activate yolov12
 
 git clone https://github.com/sunsmarterjie/yolov12 
