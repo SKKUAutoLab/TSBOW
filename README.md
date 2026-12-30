@@ -333,6 +333,10 @@ Scripts to download **<span style="color: #FFCC00">T</span><span style="color: #
 
 1. Primary Dataset: [TSBOW Full Dataset](https://huggingface.co/datasets/SKKUAutoLab/TSBOW).
 
+2. Versioned Subsets:
+    - [TSBOW v1.0.0 — Official Release](https://huggingface.co/datasets/SKKUAutoLab/TSBOW/tree/main/v1.0.0_official_release)
+    - [TSBOW v1.1.0 — Camera-Held-Out Split](https://huggingface.co/datasets/SKKUAutoLab/TSBOW/tree/main/v1.1.0_camera_held_out)
+
 
 <!-- MARK: References -->
 
